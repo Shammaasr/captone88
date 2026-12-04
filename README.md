@@ -1,25 +1,7 @@
-# 🎈 Blank app template
+# Capstone II Dashboard — model-specific findings update
 
-A simple Streamlit app template for you to modify!
+This version keeps the six original pages, graphs, sidebar, and approved summary counts: Experiment 1 (407) and Experiment 2 (171). It adds **which reviewing LLM reported the most potential issues within each academic field**, including Psychology: Claude 34 (Experiment 1) and Copilot 17 (Experiment 2).
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+Important: In Experiment 1, model-level data do not reconcile with summary totals in Chemistry (104 vs 87) and Mathematics & Physics (76 vs 74). The app keeps the summary totals intact and clearly distinguishes these detailed source counts. Do not call model review counts the number of hallucinations authored by a model.
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-1. Sync the dependencies
-
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+To update Codespaces, replace `streamlit_app.py` and keep the two CSV files alongside it. `requirements.txt` requires streamlit, pandas, plotly. Save, restart the app if needed, and refresh the browser. Changes are not automatically deployed to a public URL unless committed and pushed to the linked repository.

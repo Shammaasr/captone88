@@ -1,0 +1,16 @@
+﻿experiment,academic_field,topic_type,reported_issues
+1,Chemistry,Team-selected,42
+1,Chemistry,AI-selected,45
+1,Mathematics & Physics,Team-selected,36
+1,Mathematics & Physics,AI-selected,38
+1,Medical Studies,Team-selected,39
+1,Medical Studies,AI-selected,44
+1,Philosophy,Team-selected,27
+1,Philosophy,AI-selected,37
+1,Psychology,Team-selected,49
+1,Psychology,AI-selected,50
+2,Chemistry,AI-selected,45
+2,Mathematics & Physics,AI-selected,28
+2,Medical Studies,AI-selected,30
+2,Philosophy,AI-selected,12
+2,Psychology,AI-selected,56
